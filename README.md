@@ -1,6 +1,6 @@
 # Hi, I'm jtpsinc
 
-I work on Linux graphics for RISC-V boards and hardware monitoring for macOS.
+I work on Linux graphics for RISC-V boards.
 
 ## From Ubuntu Server to a RISC-V desktop
 
@@ -15,7 +15,3 @@ On my StarFive VisionFive 2, the screen went dark as soon as Ubuntu took over fr
 [![XFCE at 2560 × 1440 on the VisionFive 2](https://raw.githubusercontent.com/jtpsinc/jh7110-desktop-ubuntu-24.04/main/docs/screenshot.png)](https://github.com/jtpsinc/jh7110-desktop-ubuntu-24.04)
 
 On the 8 GB v1.3B board, `kmscube` ran at **24 fps at 3840 × 2160**, matching the display's 24 Hz refresh rate. See the [test results and limitations](https://github.com/jtpsinc/jh7110-gpu-ubuntu-24.04#status) before trying the GPU kernel.
-
-## Mac System Dashboard
-
-I built [a browser dashboard](https://github.com/jtpsinc/mac-system-dashboard) to see what my Mac mini is doing, from individual temperature sensors to UPS battery life. It uses Python's standard library and two small C helpers.
